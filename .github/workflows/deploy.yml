@@ -50,7 +50,7 @@ jobs:
 
       # --- PIPELINE INTEGRATION: VERIFICATION LAYER ---
       - name: Execute Headless Cypress End-to-End Suite
-        uses: cypress-io/github-action@v6
+        uses: cypress-io/github-action@v7.4.4
         with:
           install: false
           # Starts your local wrangler dev/pages server in the background
